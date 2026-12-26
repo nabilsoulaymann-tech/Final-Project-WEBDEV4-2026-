@@ -1,0 +1,1057 @@
+*{font-family: 'Geo';}
+body{
+    overflow-x: hidden;
+    background-color: white;
+    margin-left:15px ;
+    font-family: 'Geo';
+    position: relative;
+    margin-right: 0;
+    
+}
+nav ul {
+    height:10px;
+    width:100%;
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 5px;
+    border: solid 1px black;
+    flex-wrap: nowrap;
+    height:50px;
+    background-color: rgb(99, 2, 2);
+    margin-bottom:50px;
+}
+nav ul li a, .vertical  li a{
+    text-decoration: none;
+    color:white;
+    font-size:20px;
+    position: relative;
+    transition: font-weight 0.1s ease-in-out;
+} 
+nav ul li a::before, .vertical li a::before{
+    content: '';
+    width:0;
+    background-color: red;
+    position: absolute;
+    bottom:0;
+    left:0;
+    transition: 0.5s ease-in-out;
+    height: 1px;
+}
+nav ul li a:hover{
+    font-weight: bolder;
+}
+nav ul li a:hover::before, .vertical li a:hover::before{
+width:100%;
+}
+nav ul li {
+    list-style: none;
+}
+nav ul li img{
+    height:200px;
+    width:400px;
+    transform: translate(-20%,-30%);
+}
+nav ul li:first-child{
+    height:100px;
+    left:0;
+    position: absolute;
+    
+}
+.navelts{
+    margin-right:50px
+}
+#preloader{
+    background: white url(preloader.gif)  no-repeat center center;
+    position: fixed;
+    z-index: 100;
+    width:100vw;
+    height: 100vh;
+}
+.res{
+    display: none;
+    cursor: pointer;
+}
+
+.vertical {
+    position: absolute;
+    top:42px;
+    right:0;
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+    height:100vh;
+    width:250px;
+    background-color: rgb(99, 2, 2); 
+    list-style: none;
+    align-items: center;
+
+}
+#x{
+        display: block;
+        color: white;
+        font-size: 30px;
+        cursor: pointer;
+}
+.typing-container{
+    margin: auto;
+    display: flex;
+    width: fit-content;
+    justify-content: center;
+}
+#randomquote{
+    margin: auto;
+    font-size:40px;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 7px solid rgb(99, 2, 2);
+    animation:
+    typing 5.5s steps(40,end),
+    blinks 0.75s infinite ;
+    display: inline-block;
+}
+@keyframes blinks {
+    from, to {
+        border-color: transparent
+    }
+    50% {
+        border-color: brown
+    }
+}
+@keyframes typing {
+    from {
+        width:0
+    }
+    to {
+        width: 100%
+    }
+}
+@media(max-width: 800px){
+    .navelts{
+        display: none;
+    }
+    .nb2{
+        display: block;
+    }
+    .res{
+        display: block;
+        color: white;
+        font-size: 30px;
+        cursor: pointer;
+    }
+    .typing-container{
+    margin: auto;
+    display: flex;
+    width: fit-content;
+    justify-content: center;
+}
+#randomquote{
+    margin: auto;
+    font-size:20px;
+    overflow: hidden;
+    white-space: wrap;
+    border-right: 7px solid rgb(99, 2, 2);
+    animation:
+    
+    blinks 0.75s infinite ;
+    display: inline-block;
+}
+
+}
+.graduation-container {
+    border-radius: 30px;
+    position: relative;
+    margin-top: 30px;
+    min-height: 600px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to right, white 35%, transparent 80%), url("mainimg.png") center / cover no-repeat;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 50%; /* Keeps text on the faded white side */
+    z-index: 2;
+}
+
+#hero-h {
+    color: rgb(99, 2, 2);
+    font-size: 4.5em;
+    margin: 0;
+}
+
+#hero-t {
+    font-size: 2.5em;
+    font-style: italic;
+    color: black;
+    margin: 0;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.buttons button {
+    font-family: 'Geo', sans-serif;
+    font-size: 26px;
+    padding: 12px 28px;
+    border-radius: 6px; 
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: all 0.25s ease;
+}
+.buttons button:first-child {
+    background-color: rgb(99, 2, 2);
+    color: white;
+    border: 2px solid rgb(99, 2, 2);
+    box-shadow: 0 4px 12px rgba(99, 2, 2, 0.3);
+}
+
+.buttons button:first-child:hover {
+    background-color: rgb(135, 5, 5);
+    border-color: rgb(135, 5, 5);
+    transform: translateY(-2px); 
+}
+
+
+.buttons button:last-child {
+    background-color: white;
+    color: rgb(99, 2, 2);
+    border: 2px solid rgb(99, 2, 2);
+}
+
+.buttons button:last-child:hover, .faculty:hover {
+    background-color: rgb(99, 2, 2);
+    color: white;
+    transform: translateY(-2px);
+}
+
+#registration-form {
+    flex-basis:75%;
+    margin: 60px auto;
+    padding: 35px 40px;
+    background-color: white;
+    border: 2px solid rgb(99, 2, 2);
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+#registration-form h2 {
+    color: rgb(99, 2, 2);
+    font-size: 2em;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+#registration-form h3 {
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+#adfn{
+    display: flex;
+    gap: 20px;
+    width:80%;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+    height:100vh;
+    margin-top:10px
+}
+
+#registration-form input[type="text"] {
+    font-family: 'Geo';
+    font-size: 22px;
+    padding: 6px 12px;
+    border: none;
+    border-bottom: 2px solid rgb(99, 2, 2);
+    outline: none;
+    margin-left: 8px;
+}
+
+#registration-form input[type="text"]:focus {
+    background-color: #fff5f5;
+}
+
+.sex,
+.semester {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+
+.sex label,
+.semester label {
+    font-size: 20px;
+    padding: 10px 18px;
+    border: 2px solid rgb(99, 2, 2);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.sex label:hover,
+.semester label:hover {
+    background-color: #fff0f0;
+}
+
+
+.sex input[type="radio"]:checked + label,
+.semester input[type="radio"]:checked + label {
+    background-color: rgb(99, 2, 2);
+    color: white;
+}
+
+
+@media (max-width: 800px) {
+    #registration-form {
+        margin: 30px 15px;
+        padding: 25px 20px;
+    }
+
+    #registration-form h2 {
+        font-size: 1.5em;
+    }
+}
+.sex input[type='radio'], .semester input[type='radio']{
+    width: 30px;
+    position: relative;
+}
+.sex input[type='radio']::after
+, .semester input[type='radio']::after
+{
+    width: 0;
+    box-sizing: border-box;
+    height: 0;
+    content: '';
+    display:inline-block ;
+    border: solid 4px rgb(99, 2, 2);
+    background-color: rgb(99, 2, 2);
+    position: absolute;
+    left:5px;
+    top:5px;
+    opacity: 0;
+    border-radius: 50%;
+    margin-top: 5px;
+    box-shadow: 0px 0px 6px rgb(135, 5, 5,0.85) ;
+}
+.sex input[type='radio']::before, .semester input[type='radio']::before{
+    width: 30px;
+    box-sizing: border-box;
+    height: 30px;
+    content: '';
+    display: inline-block;
+    border: solid 4px rgb(99, 2, 2);
+    border-radius: 50%;
+    margin-top: 5px;
+    background-color: r;
+    box-shadow: 0px 0px 6px rgb(135, 5, 5,0.85) ;
+}
+.sex input[type='radio']:checked::after,
+.semester input[type='radio']:checked::after {
+    width: 20px;
+    height: 20px;
+    opacity: 1;
+}
+select{
+    height:60px;
+    width:100%;
+    border-radius:17% 83% 22% 78% / 100% 0% 100% 0% ;
+    border: solid 1px rgb(99, 2, 2);
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.5s ease;
+}
+select:hover{
+     background-color: #f8a0a0;
+     border-radius: 0% 100% 0% 100% / 100% 0% 100% 0% ;
+}
+select option:hover{
+     background-color: rgb(99, 2, 2);
+}
+input[type='email']{
+        font-family: 'Geo';
+    font-size: 22px;
+    padding: 6px 12px;
+    outline: none;
+    border: none;
+    border-bottom: 2px solid rgb(99, 2, 2);
+    margin-left: 8px;
+}
+input[type="email"]:focus {
+    background-color: #e08989;
+    width: 90%;
+    transition: 0.5s ease;
+}
+.file{
+    margin-top: 20px;
+}
+
+.submissions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.subcontainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+
+    width: 300px;
+    padding: 20px;
+
+    border: 2px solid rgb(99, 2, 2);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.subcontainer p {
+    margin: 10px 0;
+}
+
+.subcontainer input {
+    width: 90%;
+    padding: 8px;
+    border: none;
+    border-bottom: 1px solid rgb(99, 2, 2);
+    font-size: 16px;
+}
+
+.subcontainer button {
+    padding: 10px 15px;
+    margin-right: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.delete {
+    background-color: rgb(99, 2, 2);
+    color: white;
+    border: none;
+}
+
+.edit {
+    background-color: white;
+    color: rgb(99, 2, 2);
+    border: 2px solid rgb(99, 2, 2);
+}
+#subtn{
+    background-color: rgb(99, 2, 2);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-right: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 20px;
+}
+#searchschool {
+    background-color: rgb(99, 2, 2);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin-left: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.25s ease;
+}
+
+#searchschool:hover {
+    background-color: rgb(135, 5, 5);
+    transform: translateY(-2px);
+}
+
+#schoolList {
+    display: block;
+    width: 100%;
+    height: 55px;
+    margin-top: 15px;
+    padding: 0 45px 0 18px;
+    font-family: 'Geo';
+    font-size: 20px;
+    color: rgb(99, 2, 2);
+    text-align: left;
+    background-color: white;
+    border: 2px solid rgb(99, 2, 2);
+    border-radius: 12px;
+    cursor: pointer;
+    outline: none;
+    transition: 0.25s ease;
+}
+
+
+
+#schoolList option {
+    font-size: 18px;
+    color: black;
+    background-color: white;
+    padding: 10px;
+}
+
+#schoolList option:checked {
+    background-color: rgb(99, 2, 2);
+    color: white;
+}
+
+@media (max-width: 800px) {
+    #searchschool {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}
+/* Card Container */
+#financialaid {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border: 2px solid #6b0000;      
+  border-top: 6px solid #6b0000;    
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+
+#fnrange {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  background: #e6d6d6;              
+  border-radius: 4px;
+  outline: none;
+  margin: 20px 0 25px;
+  cursor: pointer;
+}
+
+
+#fnrange::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  background: #6b0000;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+#fnrange::-webkit-slider-thumb:hover {
+  background: #8f0000;
+  transform: scale(1.15);
+}
+#income,
+#netcost {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin: 12px 0;
+  padding: 12px 16px;
+  border-radius: 4px;
+}
+
+
+#income {
+  color: #333333;
+  background-color: #f9f4f4;
+  border-left: 4px solid #6b0000;
+}
+#netcost {
+  color: #ffffff;
+  background-color: #6b0000;
+}
+#calculator{
+    font-weight: bold;
+    color:rgb(99, 2, 2);
+    font-style: italic;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#review-section {
+  max-width: 550px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border: 2px solid rgb(99, 2, 2);
+  border-top: 6px solid rgb(99, 2, 2);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  font-family: 'Geo', sans-serif;
+}
+
+#review-section h2 {
+  color: rgb(99, 2, 2);
+  font-size: 2.2em;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+#review-section h3 {
+  font-size: 1.5em;
+  margin-bottom: 12px;
+  color: #333333;
+}
+
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  font-size: 1.25rem;
+  color: rgb(99, 2, 2);
+  margin-bottom: 8px;
+}
+
+#review-text {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: 'Geo', sans-serif;
+  font-size: 20px;
+  padding: 8px 12px;
+  border: none;
+  border-bottom: 2px solid rgb(99, 2, 2);
+  outline: none;
+  background-color: transparent;
+}
+
+#review-text:focus {
+  background-color: #fff5f5;
+}
+
+
+#score-display {
+  display: inline-block;
+  min-width: 30px;
+  text-align: center;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background-color: #f9f4f4;
+  border: 1px solid rgb(99, 2, 2);
+}
+
+
+#review-score {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  background: #e6d6d6;
+  border-radius: 4px;
+  outline: none;
+  margin: 12px 0 6px;
+  cursor: pointer;
+}
+
+#review-score::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  background: rgb(99, 2, 2);
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+#review-score::-webkit-slider-thumb:hover {
+  background: rgb(135, 5, 5);
+  transform: scale(1.15);
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  color: #555;
+  padding: 0 2px;
+}
+
+/* Submit Button */
+#add-review-btn {
+  width: 100%;
+  font-family: 'Geo', sans-serif;
+  font-size: 22px;
+  padding: 12px 20px;
+  background-color: rgb(99, 2, 2);
+  color: white;
+  border: 2px solid rgb(99, 2, 2);
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(99, 2, 2, 0.3);
+  transition: all 0.25s ease;
+}
+
+#add-review-btn:hover {
+  background-color: rgb(135, 5, 5);
+  border-color: rgb(135, 5, 5);
+  transform: translateY(-2px);
+}
+.review-summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.summary-box {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #f9f4f4;
+  border: 1px solid #e6d6d6;
+}
+
+.summary-box p {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.summary-box h3 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.summary-box.positive h3 {
+  color: #1b6b2f;
+}
+
+.summary-box.negative h3 {
+  color: rgb(135, 5, 5); 
+}
+
+.summary-box.balance {
+  background-color: rgb(99, 2, 2);
+  border-color: rgb(99, 2, 2);
+}
+
+.summary-box.balance p,
+.summary-box.balance h3 {
+  color: #ffffff;
+}
+
+/* History List */
+#review-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.review-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 15px;
+  background-color: #ffffff;
+  border: 1px solid #e6d6d6;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  font-size: 1.15rem;
+}
+
+.review-item.positive-item {
+  border-left: 5px solid #1b6b2f;
+}
+
+.review-item.negative-item {
+  border-left: 5px solid rgb(99, 2, 2);
+}
+
+.review-note {
+  font-weight: bold;
+  margin-left: auto;
+  margin-right: 15px;
+}
+
+.positive-item .review-note {
+  color: #1b6b2f;
+}
+
+.negative-item .review-note {
+  color: rgb(99, 2, 2);
+}
+
+.delete-btn {
+  background-color: rgb(99, 2, 2);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-family: 'Geo', sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: rgb(135, 5, 5);
+}
+
+@media (max-width: 800px) {
+  #review-section {
+    margin: 30px 15px;
+    padding: 20px;
+  }
+
+  .review-summary {
+    flex-direction: column;
+  }
+}
+.faculty{
+        background-color: white;
+    color: rgb(99, 2, 2);
+    border: 2px solid rgb(99, 2, 2);
+        font-size: 26px;
+    padding: 12px 28px;
+    border-radius: 6px; 
+    cursor: pointer;
+    letter-spacing: 1px;
+     transition: all 0.25s ease;
+     display:inline-block;
+     margin-left:0px;
+      transition: all 0.25s ease;
+}
+#displayfaculty{
+  flex: 0.7;
+  min-height: 320px;
+  background-image: url('mainimg.jpg');
+  background-size: cover;
+  background-position: center;
+  aspect-ratio: 4/3;
+  border: solid 5px rgb(99, 2, 2);
+  border-radius:10%;
+}
+#faculties{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    align-items:center;
+
+}
+
+#library {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 85%;
+    margin: auto;
+    text-align: center;
+}
+
+#library h1 {
+    color: rgb(99, 2, 2);
+    font-size: 3em;
+    margin-bottom: 0;
+}
+
+#library p {
+    font-size: 22px;
+}
+
+/* SEARCH CONTAINER */
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 80%;
+}
+
+#bookname {
+    width: 70%;
+    font-size: 22px;
+    padding: 10px 15px;
+    border: none;
+    border-bottom: 2px solid rgb(99, 2, 2);
+    outline: none;
+}
+
+#bookname:focus {
+    background-color: #fff5f5;
+}
+
+/* BUTTON */
+
+#searchBtn {
+    background-color: rgb(99, 2, 2);
+    color: white;
+    border: 2px solid rgb(99, 2, 2);
+    font-size: 22px;
+    padding: 12px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+#searchBtn:hover {
+    background-color: rgb(135, 5, 5);
+    border-color: rgb(135, 5, 5);
+    transform: translateY(-2px);
+}
+
+/* BOOK CARD */
+
+.book-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 70%;
+    min-height: 300px;
+    padding: 30px;
+    margin: 30px auto;
+
+    border: 5px solid rgb(99, 2, 2);
+    border-radius: 15px;
+
+    transition: all 0.25s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(99, 2, 2, 0.2);
+}
+
+#cover {
+    width: 180px;
+    max-height: 260px;
+    object-fit: contain;
+}
+
+.book-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#result {
+    color: rgb(99, 2, 2);
+    font-size: 2em;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+
+    #library {
+        width: 95%;
+    }
+
+    #library h1 {
+        font-size: 2em;
+    }
+
+    .search-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #bookname {
+        width: 90%;
+    }
+
+    #searchBtn {
+        width: 100%;
+    }
+
+    .book-card {
+        flex-direction: column;
+        width: 80%;
+    }
+}
+
+body {
+    margin: 0 15px;
+}
+
+
+#adfn,
+#faculties,
+#library {
+    width: min(1200px, 95%);
+    margin: 60px auto;
+}
+
+
+#adfn {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    height: auto;  
+}
+
+#registration-form {
+    flex: 2;
+    min-width: 0;
+    margin: 0;
+}
+
+#financialaid {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+
+#faculties {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+#buttons {
+    flex: 1;
+}
+
+#buttons .faculty {
+    width: 100%;
+}
+
+#displayfaculty {
+    flex: 2;
+    min-width: 0;
+}
+
+/* Phones and tablets: everything in one column */
+@media (max-width: 900px) {
+    #adfn,
+    #faculties {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #buttons,
+    #displayfaculty {
+        flex: none;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
